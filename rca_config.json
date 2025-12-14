@@ -1,0 +1,16 @@
+{
+  "modality_input_dimensions": {
+    "metrics": 60,
+    "logs": 40,
+    "traces": 40,
+    "infrastructure": 40
+  },
+  "num_fault_classes": 4,
+  "num_service_classes": 2,
+  "hidden_dimension": 96,
+  "dropout_rate": 0.35,
+  "l1_regularization": 5e-05,
+  "l2_regularization": 0.0005,
+  "noise_std": 0.08,
+  "model_parameters": 292806
+}
